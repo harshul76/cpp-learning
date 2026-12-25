@@ -16,6 +16,6 @@ int main(){
     std::cout << "Give your desired base of the Triangle:" << '\n';
     std::cin >> b;
     double c = sqrt(a*a+b*b);
-    std::cout << "The hypotenuse of the Triangle with base " << b << " and hypotenuse " << a << " is " << c;
+    std::cout << "The hypotenuse of the Triangle with base " << b << " and altitude " << a << " is " << c;
 
 }
