@@ -6,3 +6,4 @@ Just updating my small C++ programs as i learn C++ from scratch and basics
 2. 'basiccalculator.cpp' : Calculates sum , difference , multiplication , division of two numbers.
 3. 'tempconvereter.cpp' : Converts Temperature from Celsius to Fahrenheit and vice versa by taking magnitude of Temperature and Unit of Temperature as input.
 4. 'sum_of_sigits.cpp' : Finds correct sum of digits of positive integers.
+5. 'multiplication_table.cpp' : Prints table of a number till 10 and prints the sum of all the products of each multiplication.
