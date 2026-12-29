@@ -12,4 +12,4 @@ Just updating my small C++ programs as i learn C++ from scratch and basics
 8. 'pingenerator.cpp' : Generates a random 4 Digit PIN.
 9. 'numberguess.cpp' : It is a basic fun number guessing game with a number from 1 to 100. It can not handle error if you give text as input instead of a number.
 10. 'primechecker.cpp' : Checks whether a number is prime or not. For loop and function has been used in the program.
-11. 
+11. 'bankbalance.cpp' : A mini ATM where you can deposit or withdraw money and check your balance. The program contains use of functions.
